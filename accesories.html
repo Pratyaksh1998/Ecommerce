@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Products</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+
+<body>
+    <div class="header">
+        <div class="container">
+           <div class="navbar">
+               <div class="logo">
+                   <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\logo2.png" width="125px">
+       
+               </div>
+               <nav>
+                   <ul id="Menuitems">
+                       <li><a href="index.html">HOME</a></li>
+                       <li><a href="#footer">ABOUT</a></li>
+                       <li><a href="#footer">CONTACT</a></li>
+                       <li><a href="login.html">ACCOUNT</a></li>
+                   </ul>
+               </nav>  
+               <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\cart.png" width="20px" height="20px" class="cart-icon">
+               <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\menu.jpg" 
+               class="menu-icon" onclick="menutoggle()">
+           </div>
+           </div>
+       </div>
+
+     <div class="small-container">
+        <div class="row row-2">
+            <h2>All Products</h2>
+            <select id="categorySelect" onchange="updateProductOptions()">
+                <option>MEN</option>
+                <option>WOMEN</option>
+                
+             </select>
+             <select id="productSelect" onchange="filterProducts()">
+                
+             </select>
+
+        </div>
+
+        <div class="products-container">
+
+        <!------PRODUCT NAME-SHOES------------->
+
+             <div class="col-4 wbagpacks">
+                <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\mens accesories\bag1.jpeg">
+                <h4>Red tape shoes</h4>
+                <div class="rating">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                 <p>$32.18</p>
+             </div>
+             <div class="col-4 purse">
+                <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\women accesories\purse2.jpeg">
+                <h4>Red tape shoes</h4>
+                <div class="rating">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    
+                </div>
+                 <p>$36.57</p>
+             </div>
+             <div class="col-4 belt">
+                <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\mens accesories\belt2.png">
+                <h4>Leather Belt for Men</h4>
+                <div class="rating">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                 <p>$29.07</p>
+             </div>
+         
+         
+            
+            <div class="col-4 wallet">
+               <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\mens accesories\wallet.png">
+               <h4>Red tape shoes</h4>
+               <div class="rating">
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   
+               </div>
+                <p>$30.12</p>
+            </div>
+            
+         
+        
+            <div class="col-4 wbelt">
+               <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\women accesories\belt.jpeg">
+               <h4>Red tape shoes</h4>
+               <div class="rating">
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+               </div>
+                <p>$19.78</p>
+            </div>
+            
+
+        
+            
+
+
+
+              <!--PRODUCT- bagpacks-->
+             <div class="col-4 bagpacks">
+                
+                <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\mens accesories\bag.jpeg">
+                <h4>Red tape jacket</h4>
+                <div class="rating">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                 <p>$29.07</p>
+             </div>
+
+
+        
+
+             <div class="col-4 bagpacks">
+                
+                <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\mens accesories\bag1.jpeg">
+                <h4>Red tape sweaters</h4>
+                <div class="rating">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                 <p>$29.07</p>
+             </div>
+
+
+             <div class="col-4 belt">
+                
+                <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\mens accesories\accesories.png">
+                <h4>Red tape sweaters</h4>
+                <div class="rating">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                 <p>$29.07</p>
+             </div>
+           
+             
+
+
+
+
+
+        </div>
+        <br>
+        <div class="page-btn">
+            <span class="page-btn-item" data-page="1">1</span>
+            <span class="page-btn-item" data-page="2">2</span>
+            <span class="page-btn-item" data-page="3">3</span>
+            <span class="page-btn-item" data-page="4">4</span>
+            <span>&#8594;</span>
+        </div>
+     </div>
+
+     <div class="footer" id="footer">
+        <div class="container">
+            <div class="row">
+                <div class="footer-col-1">
+                    <h3>Download our App</h3>
+                    <p>Download our app for Android and ios mobile phone.</p>
+                    <div class="app-logo">
+                        <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\applogo.png">
+                        <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\applogo2.png">
+                    </div>
+                </div>
+                <div class="footer-col-2">
+                    <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\logo2.png">
+                    <p>Contact number-0123456789 <br> Email id- Redtape@gmail.com.</p>
+                </div>
+                <div class="footer-col-3">
+                    <h3>Useful Links</h3>
+                    <ul>
+                        <li>Coupons</li>
+                        <li>Blog Post</li>
+                        <li>Return Policy</li>
+                        <li>Join Affiliate</li>
+                    </ul>
+            </div>
+            <div class="footer-col-3">
+                <h3>Follow Us</h3>
+                <ul>
+                    <li>Facebook</li>
+                    <li>Instagram</li>
+                    <li>Twitter</li>
+                    <li>Youtube</li>
+                </ul>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">Copyright 2020 -Easy Tutorials</p>
+        </div>
+    </div>
+    <button class="scroll-to-top" onclick="scrollToHeader()">↑</button>
+
+
+
+
+
+    
+     <script>
+        var Menuitems = document.getElementById("Menuitems");
+        
+        Menuitems.style.maxHeight = "0px";
+    
+        function menutoggle(){
+        if(Menuitems.style.maxHeight == "0px")
+           {
+            Menuitems.style.maxHeight = "200px";
+          }
+        else
+          {
+            Menuitems.style.maxHeight="0px";
+          }
+    }
+    function scrollToHeader() {
+    // Scroll to the top of the page
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+window.onscroll = function() {
+    var scrollButton = document.querySelector(".scroll-to-top");
+    if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+        scrollButton.style.display = "block";
+    } else {
+        scrollButton.style.display = "none";
+    }
+};
+</script>
+
+
+
+
+
+
+
+
+
+<script>
+
+// This function updates the product options based on the selected category
+function updateProductOptions() {
+    var category = document.getElementById("categorySelect").value;
+    var productSelect = document.getElementById("productSelect");
+
+    // Clear previous options
+    productSelect.innerHTML = "";
+
+    // Add options based on the selected category
+    if (category === "MEN") {
+        var options = ["BAGPACKS", "WALLET", "BELT"];
+    } else if (category === "WOMEN") {
+        var options = ["BAGPACKS", "PURSE", "BELT"]; 
+    } else {
+        var options = [];
+    }
+
+    // Populate the productSelect dropdown with options
+    options.forEach(function(option) {
+        var optionElement = document.createElement("option");
+        optionElement.textContent = option;
+        productSelect.appendChild(optionElement);
+    });
+
+    // Call filterProducts to update the displayed products
+    filterProducts();
+}
+
+   // This function filters the products based on the selected category and product type
+    function filterProducts() {
+    var category = document.getElementById("categorySelect").value;
+    var productType = document.getElementById("productSelect").value;
+
+    var allProducts = document.querySelectorAll(".products-container .col-4");
+
+    allProducts.forEach(function(product) {
+        var isBagpacks = product.classList.contains("bagpacks");
+        var isWallet = product.classList.contains("wallet");
+        var isBelt = product.classList.contains("belt");
+        
+        // For women accesories
+        var isWBagpacks = product.classList.contains("wbagpacks");
+        var isPurse = product.classList.contains("purse");
+        var isWBelt = product.classList.contains("wbelt");
+       
+
+        // Show products based on selected options
+        if (category === "MEN") {
+            if (productType === "BAGPACKS" && isBagpacks) {
+                product.style.display = "block";
+            } else if (productType === "WALLET" && isWallet) {
+                product.style.display = "block";
+            } else if (productType === "BELT" && isBelt) {
+                product.style.display = "block";
+            } else {
+                product.style.display = "none";
+            }
+        } else if (category === "WOMEN") {
+            if (productType === "BAGPACKS" && isWBagpacks) {
+                product.style.display = "block";
+            } else if (productType === "PURSE" && isPurse) {
+                product.style.display = "block";
+            } else if (productType === "BELT" && isWBelt) {
+                product.style.display = "block";
+            }  else {
+                product.style.display = "none";
+            }
+        } else {
+            product.style.display = "none";
+        }
+    });
+}
+
+// Call the function once to populate the productSelect dropdown when the page loads
+updateProductOptions();
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Products</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+
+</head>
+<body>
+    <div class="header">
+        <div class="container">
+           <div class="navbar">
+               <div class="logo">
+                   <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\logo2.png" width="125px">
+       
+               </div>
+               <nav>
+                   <ul id="Menuitems">
+                       <li><a href="index.html">HOME</a></li>
+                       <li><a href="#footer">ABOUT</a></li>
+                       <li><a href="#footer">CONTACT</a></li>
+                       <li><a href="login.html">ACCOUNT</a></li>
+                   </ul>
+               </nav>  
+               <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\cart.png" width="20px" height="20px" class="cart-icon">
+               <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\menu.jpg" 
+               class="menu-icon" onclick="menutoggle()">
+           </div>
+           </div>
+       </div>
+
+     <div class="small-container">
+        <div class="row row-2">
+            <h2>All Products</h2>
+            <select id="categorySelect" onchange="updateProductOptions()">
+                <option>FOOTWEAR</option>
+                <option>TOP WEAR</option>
+                <option>BOTTOM WEAR</option>
+                <option>SPORTS WEAR</option>
+                
+             </select>
+             <select id="productSelect" onchange="filterProducts()">
+                
+             </select>
+
+        </div>
+
+        <div class="products-container">
+
+        <!------PRODUCT NAME-SHOES------------->
+
+             <div class="col-4 shoes">
+                <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\women shoes\shoes2.jpg">
+                <h4>womens shoes</h4>
+                <div class="rating">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                 <p>$32.18</p>
+             </div>
+             <div class="col-4 shoes">
+                <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\women shoes\shoes1.jpeg">
+                <h4>women shoes</h4>
+                <div class="rating">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    
+                </div>
+                 <p>$36.57</p>
+             </div>
+             <div class="col-4 shoes">
+                <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\mens shoes\shoes1.jpeg">
+                <h4>Red tape shoes</h4>
+                <div class="rating">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                 <p>$29.07</p>
+             </div>
+         
+         
+            <div class="col-4 shoes">
+               <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\mens shoes\shoes13.jpeg">
+               <h4>Red tape shoes</h4>
+               <div class="rating">
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+               </div>
+                <p>$12.18</p>
+            </div>
+            <div class="col-4 shoes">
+               <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\mens shoes\shoes6.jpeg">
+               <h4>Red tape shoes</h4>
+               <div class="rating">
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   
+               </div>
+                <p>$30.12</p>
+            </div>
+            <div class="col-4 shoes">
+               <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\mens shoes\shoes11.jpeg">
+               <h4>Red tape shoes</h4>
+               <div class="rating">
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+               </div>
+                <p>$15.27</p>
+            </div>
+         
+        
+            <div class="col-4 shoes">
+               <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\mens shoes\shoes12.jpeg">
+               <h4>Red tape shoes</h4>
+               <div class="rating">
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+               </div>
+                <p>$19.78</p>
+            </div>
+            <div class="col-4 shoes">
+               <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\mens shoes\shoes4.png">
+               <h4>Red tape shoes</h4>
+               <div class="rating">
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   
+               </div>
+                <p>$21.87</p>
+            </div>
+            <div class="col-4 shoes">
+               <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\mens shoes\shoes5.jpeg">
+               <h4>Red tape shoes</h4>
+               <div class="rating">
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+               </div>
+                <p>$19.07</p>
+            </div>
+
+        
+            <div class="col-4 shoes">
+               <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\mens shoes\shoes2.jpg">
+               <h4>Red tape shoes</h4>
+               <div class="rating">
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+               </div>
+                <p>$32.18</p>
+            </div>
+            <div class="col-4 shoes">
+               <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\mens shoes\shoes10.jpeg">
+               <h4>Red tape shoes</h4>
+               <div class="rating">
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   <i class="fa fa-star" aria-hidden="true"></i>
+                   
+               </div>
+                <p>$36.57</p>
+            </div>
+
+
+
+
+          <!---PRODUCT- SLEEPERS-->  
+
+           
+             <div class="col-4 sleepers">
+                
+                <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\women shoes\sandals1.jpg">
+                <h4>Red tape sleepers</h4>
+                <div class="rating">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                 <p>$29.07</p>
+             </div>
+             <div class="col-4 sleepers">
+                
+                <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\women shoes\slepers.jpg">
+                <h4>Red tape sleepers</h4>
+                <div class="rating">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                 <p>$29.07</p>
+             </div>
+
+
+                  <!--PRODUCT- SOCKS-->
+             <div class="col-4 socks">
+                
+                <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\women socks\socks1.jpg">
+                <h4>Red tape sleepers</h4>
+                <div class="rating">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                 <p>$29.07</p>
+             </div>
+
+
+
+
+               <!--PRODUCT- TSHIRT-->
+             <div class="col-4 tshirt">
+                
+                <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\women tshirts\tshirt2.jpg">
+                <h4>Red tape t-shirt</h4>
+                <div class="rating">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                 <p>$29.07</p>
+             </div>
+
+             <div class="col-4 shirt">
+                
+                <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\womens shirts\shirt.jpg">
+                <h4>Red tape t-shirt</h4>
+                <div class="rating">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                 <p>$29.07</p>
+             </div>
+
+              <!--PRODUCT- JACKETS-->
+             <div class="col-4 jacket">
+                
+                <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\women jacket\women jacket.png">
+                <h4>Red tape jacket</h4>
+                <div class="rating">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                 <p>$29.07</p>
+             </div>
+
+
+             <!--PRODUCT- SWEATER-->
+
+             <div class="col-4 sweater">
+                
+                <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\women sweater\women sweater.jpeg">
+                <h4>Red tape sweaters</h4>
+                <div class="rating">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                 <p>$29.07</p>
+             </div>
+                    
+             <div class="col-4 sweater">
+                
+                <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\women sweater\women sweater2.jpeg">
+                <h4>Red tape sweaters</h4>
+                <div class="rating">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                 <p>$29.07</p>
+             </div>
+               
+
+
+                  <!--PRODUCT- SWEATHOODIE-->
+
+             <div class="col-4 sweathoodie">
+                
+                <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\womens hoddie\hoddie.jpg">
+                <h4>Red tape sweaters</h4>
+                <div class="rating">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                 <p>$29.07</p>
+             </div>
+           
+             <!---product-bottomwear -->
+             <div class="col-4 jeans">
+                
+                <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\women jeans\jeans.jpeg">
+                <h4>JEANS</h4>
+                <div class="rating">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                 <p>$12.87</p>
+             </div>
+
+             <div class="col-4 jeans">
+                
+                <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\women jeans\jeans2.jpeg">
+                <h4>JEANS</h4>
+                <div class="rating">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                 <p>$12.87</p>
+             </div>
+
+             <div class="col-4 trouser">
+                
+                <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\women trouser\trouser.jpg">
+                <h4>JEANS</h4>
+                <div class="rating">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                 <p>$12.87</p>
+             </div>
+               
+
+
+             <div class="col-4 shorts">
+                
+                <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\womens shorts\shorts1.jpg">
+                <h4>JEANS</h4>
+                <div class="rating">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                 <p>$12.87</p>
+             </div>
+
+                <!--product tracksuit-->
+
+             <div class="col-4 tracksuit">
+                
+                <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\womens tracksuits\track suit.jpg">
+                <h4>Red tape sweaters</h4>
+                <div class="rating">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                 <p>$29.07</p>
+             </div>
+
+             <div class="col-4 tracksuit">
+                
+                <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\womens tracksuits\track suit1.jpg">
+                <h4>Red tape sweaters</h4>
+                <div class="rating">
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                    <i class="fa fa-star" aria-hidden="true"></i>
+                </div>
+                 <p>$29.07</p>
+             </div>
+
+
+        </div>
+        <br>
+        <div class="page-btn">
+            <span class="page-btn-item" data-page="1">1</span>
+            <span class="page-btn-item" data-page="2">2</span>
+            <span class="page-btn-item" data-page="3">3</span>
+            <span class="page-btn-item" data-page="4">4</span>
+            <span>&#8594;</span>
+        </div>
+     </div>
+
+     <div class="footer" id="footer">
+        <div class="container">
+            <div class="row">
+                <div class="footer-col-1">
+                    <h3>Download our App</h3>
+                    <p>Download our app for Android and ios mobile phone.</p>
+                    <div class="app-logo">
+                        <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\applogo.png">
+                        <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\applogo2.png">
+                    </div>
+                </div>
+                <div class="footer-col-2">
+                    <img src="C:\Users\Pratyaksh Chaudhary\OneDrive\Pictures\website images\logo2.png">
+                    <p>Contact number-0123456789 <br> Email id- Redtape@gmail.com.</p>
+                </div>
+                <div class="footer-col-3">
+                    <h3>Useful Links</h3>
+                    <ul>
+                        <li>Coupons</li>
+                        <li>Blog Post</li>
+                        <li>Return Policy</li>
+                        <li>Join Affiliate</li>
+                    </ul>
+            </div>
+            <div class="footer-col-3">
+                <h3>Follow Us</h3>
+                <ul>
+                    <li>Facebook</li>
+                    <li>Instagram</li>
+                    <li>Twitter</li>
+                    <li>Youtube</li>
+                </ul>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">Copyright 2020 -Easy Tutorials</p>
+        </div>
+    </div>
+    <button class="scroll-to-top" onclick="scrollToHeader()">↑</button>
+
+
+
+
+
+    
+     <script>
+        var Menuitems = document.getElementById("Menuitems");
+        
+        Menuitems.style.maxHeight = "0px";
+    
+        function menutoggle(){
+        if(Menuitems.style.maxHeight == "0px")
+           {
+            Menuitems.style.maxHeight = "200px";
+          }
+        else
+          {
+            Menuitems.style.maxHeight="0px";
+          }
+    }
+    function scrollToHeader() {
+    // Scroll to the top of the page
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+window.onscroll = function() {
+    var scrollButton = document.querySelector(".scroll-to-top");
+    if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+        scrollButton.style.display = "block";
+    } else {
+        scrollButton.style.display = "none";
+    }
+};
+</script>
+
+
+
+
+
+
+
+
+
+<script>
+
+// This function updates the product options based on the selected category
+function updateProductOptions() {
+    var category = document.getElementById("categorySelect").value;
+    var productSelect = document.getElementById("productSelect");
+
+    // Clear previous options
+    productSelect.innerHTML = "";
+
+    var options = [];
+
+    // Add options based on the selected category
+    if (category === "FOOTWEAR") {
+        options = ["SHOES", "SLEEPERS", "SOCKS"];
+    } else if (category === "TOP WEAR") {
+        options = ["T-SHIRT", "SHIRTS", "JACKET", "SWEATER", "SWEATHOODIE"];
+    } else if (category === "BOTTOM WEAR") {
+        options = ["JEANS", "TROUSER", "SHORTS"]; // Added bottom wear options
+    } else if (category === "SPORTS WEAR") {
+        options = ["TRACKSUIT"]; // Added sports wear options
+    } 
+
+    // Populate the productSelect dropdown with options
+    options.forEach(function(option) {
+        var optionElement = document.createElement("option");
+        optionElement.textContent = option;
+        productSelect.appendChild(optionElement);
+    });
+
+    // Call filterProducts to update the displayed products
+    filterProducts();
+}
+
+// This function filters the products based on the selected category and product type
+function filterProducts() {
+    var category = document.getElementById("categorySelect").value;
+    var productType = document.getElementById("productSelect").value;
+
+    var allProducts = document.querySelectorAll(".products-container .col-4");
+
+    allProducts.forEach(function(product) {
+        var isShoes = product.classList.contains("shoes");
+        var isSleepers = product.classList.contains("sleepers");
+        var isSocks = product.classList.contains("socks");
+        
+        // For Top Wear
+        var isTShirt = product.classList.contains("tshirt");
+        var isShirt = product.classList.contains("shirt");
+        var isJacket = product.classList.contains("jacket");
+        var isSweater = product.classList.contains("sweater");
+        var isSweathoodie = product.classList.contains("sweathoodie");
+        
+        // For Bottom Wear
+        var isJeans = product.classList.contains("jeans");
+        var isTrouser = product.classList.contains("trouser");
+        var isShorts = product.classList.contains("shorts");
+
+        // For Sports Wear
+        var isTracksuit = product.classList.contains("tracksuit");
+
+        // Show products based on selected options
+        if (category === "FOOTWEAR") {
+            if (productType === "SHOES" && isShoes) {
+                product.style.display = "block";
+            } else if (productType === "SLEEPERS" && isSleepers) {
+                product.style.display = "block";
+            } else if (productType === "SOCKS" && isSocks) {
+                product.style.display = "block";
+            } else {
+                product.style.display = "none";
+            }
+        } else if (category === "TOP WEAR") {
+            if (productType === "T-SHIRT" && isTShirt) {
+                product.style.display = "block";
+            } else if (productType === "SHIRTS" && isShirt) {
+                product.style.display = "block";
+            } else if (productType === "JACKET" && isJacket) {
+                product.style.display = "block";
+            } else if (productType === "SWEATER" && isSweater) {
+                product.style.display = "block";
+            } else if (productType === "SWEATHOODIE" && isSweathoodie) {
+                product.style.display = "block";
+            } else {
+                product.style.display = "none";
+            }
+        } else if (category === "BOTTOM WEAR") {
+            if (productType === "JEANS" && isJeans) {
+                product.style.display = "block";
+            } else if (productType === "TROUSER" && isTrouser) {
+                product.style.display = "block";
+            } else if (productType === "SHORTS" && isShorts) {
+                product.style.display = "block";
+            } else {
+                product.style.display = "none";
+            }
+        } else if (category === "SPORTS WEAR") {
+            if (productType === "TRACKSUIT" && isTracksuit) {
+                product.style.display = "block";
+            } else {
+                product.style.display = "none";
+            }
+        } else {
+            product.style.display = "none";
+        }
+    });
+}
+
+// Call the function once to populate the productSelect dropdown when the page loads
+updateProductOptions();
+
+</script>
+
+
+</body>
+</html>
